@@ -1,0 +1,2 @@
+# Akabane
+my blog.
